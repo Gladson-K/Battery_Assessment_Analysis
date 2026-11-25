@@ -1,5 +1,9 @@
 # Battery Safety Platform
 
+## Description
+
+STM32F4 battery/thermal safety reference design with deterministic fault handling; not a certified BMS.
+
 STM32F4 battery and thermal safety controller with deterministic fault handling,
 optional on-device machine learning, five hardware profiles, engineering
 diagrams, and a NAS-based telemetry platform.
