@@ -1,0 +1,23 @@
+{
+  "name": "Battery Safety Platform",
+  "slug": "batteryproject",
+  "repo": "https://github.com/Gladson-K/Battery_Assessment_Analysis",
+  "tagline": "Battery/thermal safety reference design",
+  "description": "STM32F4 battery and thermal safety controller with telemetry tooling.",
+  "version": "0.1.0",
+  "stack": [
+    "C",
+    "STM32",
+    "Python"
+  ],
+  "safety": "Reference design only, not a certified BMS. Do not use for protection decisions.",
+  "checks": [
+    "make -n firmware",
+    "python -m pytest -q"
+  ],
+  "links": {
+    "Repository": "https://github.com/Gladson-K/Battery_Assessment_Analysis",
+    "README": "https://github.com/Gladson-K/Battery_Assessment_Analysis#readme"
+  },
+  "footer": "Read-only local console \u00b7 synthetic/demo data only"
+}
