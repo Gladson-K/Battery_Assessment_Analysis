@@ -19,5 +19,14 @@
     "Repository": "https://github.com/Gladson-K/Battery_Assessment_Analysis",
     "README": "https://github.com/Gladson-K/Battery_Assessment_Analysis#readme"
   },
-  "footer": "Read-only local console \u00b7 synthetic/demo data only"
+  "footer": "Read-only local console · synthetic/demo data only",
+  "domain": "Embedded & Edge",
+  "accent": "#7dd3c7",
+  "use_cases": [
+    "Prototype battery-pack protection logic and telemetry.",
+    "Run host-side safety tests and firmware profile builds.",
+    "Evaluate advisory ML against deterministic safety rules."
+  ],
+  "quick_start": "./deploy.sh --profile demo",
+  "models": []
 }
